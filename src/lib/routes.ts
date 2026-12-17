@@ -1,16 +1,30 @@
 /**
  * Static (non-dynamic) routes of the site. Used by the sitemap and by `pnpm validate`
  * to check that nav/footer links point at real pages.
- * When a niche adds a page (e.g. src/app/menu/page.tsx), add "/menu" here.
  */
-export const STATIC_ROUTES = ["/", "/about", "/services", "/gallery", "/faq", "/contact"] as const;
+export const STATIC_ROUTES = [
+  "/",
+  "/about",
+  "/causes",
+  "/donate",
+  "/events",
+  "/timings",
+  "/gallery",
+  "/live",
+  "/volunteer",
+  "/reports",
+  "/faq",
+  "/contact",
+] as const;
 
-/**
- * Static export refuses a dynamic route whose generateStaticParams() returns [].
- * When a list is empty (e.g. a site with no services) we emit this one placeholder
- * slug instead; the page calls notFound() for it and scripts/postbuild.ts deletes
- * the generated folder, so nothing is published.
- */
+export function causePath(slug: string): string {
+  return `/causes/${slug}`;
+}
+
+export function eventPath(slug: string): string {
+  return `/events/${slug}`;
+}
+
 export const EMPTY_STATIC_PARAM = "__empty";
 
 export function slugParams(slugs: string[]): { slug: string }[] {

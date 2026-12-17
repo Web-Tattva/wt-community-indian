@@ -1,0 +1,49 @@
+{
+  "youtubeId": "jfKfPfyJRdk",
+  "streamTitle": "Live Garbhagriha Darshan & Sandhya Aarti",
+  "statusLabel": "Daily Live Broadcast • 05:30 AM & 07:00 PM IST",
+  "scheduleNote": "Join devotees worldwide for Kakad Aarti, Madhyanha Naivedya, and Sandhya Maha-Aarti directly from the sanctum.",
+  "poster": {
+    "src": "/images/event-aarti.webp",
+    "alt": "Evening Maha-Aarti ceremony broadcast live from the temple",
+    "width": 1200,
+    "height": 1800
+  },
+  "dailyBroadcasts": [
+    {
+      "title": "Kakad Aarti & Suprabhatam",
+      "time": "05:30 AM IST",
+      "note": "Morning camphor aarti and Vedic wake-up hymns"
+    },
+    {
+      "title": "Madhyanha Maha-Naivedya",
+      "time": "12:30 PM IST",
+      "note": "Midday bhog and conch-shell mangal aarti"
+    },
+    {
+      "title": "Sandhya Maha-Aarti & Bhajan",
+      "time": "07:00 PM IST",
+      "note": "Main evening aarti with nagada and temple bells"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Kartik Deepotsav 1,008 Diya Aradhana Highlights",
+      "duration": "18:40",
+      "date": "Kartik Pournima",
+      "youtubeId": "jfKfPfyJRdk"
+    },
+    {
+      "title": "Ekadashi Rudrabhishek & Vedic Chanting",
+      "duration": "24:15",
+      "date": "Ashadhi Ekadashi",
+      "youtubeId": "jfKfPfyJRdk"
+    },
+    {
+      "title": "Ved Pathshala Annual Convocation & Swasti Vachan",
+      "duration": "14:20",
+      "date": "Guru Pournima",
+      "youtubeId": "jfKfPfyJRdk"
+    }
+  ]
+}

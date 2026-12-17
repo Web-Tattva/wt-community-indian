@@ -1,0 +1,89 @@
+{
+  "daily": [
+    {
+      "id": "kakad-aarti",
+      "name": "Kakad Aarti & Suprabhatam",
+      "sanskritName": "काकड आरती",
+      "time": "05:30 AM – 06:00 AM",
+      "description": "Morning awakening ritual with camphor lamp, shankh naad, and Vedic suprabhatam chanting.",
+      "icon": "sun",
+      "highlight": true
+    },
+    {
+      "id": "morning-darshan",
+      "name": "Morning Sarva Darshan & Abhishek",
+      "sanskritName": "प्रातः दर्शन",
+      "time": "06:00 AM – 12:15 PM",
+      "description": "Open sanctum darshan for all devotees. Pre-booked Laghu Rudra and Sahasranam archana.",
+      "icon": "flower"
+    },
+    {
+      "id": "madhyanha-aarti",
+      "name": "Madhyanha Maha-Naivedya & Aarti",
+      "sanskritName": "मध्यान्ह आरती",
+      "time": "12:30 PM – 01:00 PM",
+      "description": "Midday sattvic bhog offering followed by Annakshetra prasad distribution.",
+      "icon": "flame",
+      "highlight": true
+    },
+    {
+      "id": "sanctum-rest",
+      "name": "Afternoon Sanctum Rest",
+      "sanskritName": "मध्यान्ह विश्राम",
+      "time": "01:00 PM – 04:00 PM",
+      "description": "Garbhagriha doors remain closed; courtyard, library, and gaushala remain open for visitors.",
+      "icon": "clock"
+    },
+    {
+      "id": "evening-darshan",
+      "name": "Evening Darshan & Deep-Puja",
+      "sanskritName": "सायं दर्शन",
+      "time": "04:00 PM – 07:00 PM",
+      "description": "Peaceful evening darshan with incense, floral shringar, and Vishnu/Shiva Sahasranam.",
+      "icon": "sparkles"
+    },
+    {
+      "id": "sandhya-aarti",
+      "name": "Sandhya Maha-Aarti (Live)",
+      "sanskritName": "संध्या महाआरती",
+      "time": "07:00 PM – 07:30 PM",
+      "description": "Grand evening aarti with brass nagada, temple bells, and live YouTube broadcast.",
+      "icon": "flame",
+      "highlight": true
+    },
+    {
+      "id": "shej-aarti",
+      "name": "Shej Aarti & Closing",
+      "sanskritName": "शेजारती",
+      "time": "09:15 PM – 09:30 PM",
+      "description": "Night lullaby hymns and closing of the sanctum doors for the day.",
+      "icon": "moon"
+    }
+  ],
+  "specialDays": [
+    {
+      "day": "Ekadashi",
+      "title": "Ekadashi Extended Darshan & Bhajan",
+      "timings": "05:00 AM – 10:30 PM (No afternoon closure)",
+      "note": "Continuous darshan with evening Haripath and falahar prasad."
+    },
+    {
+      "day": "Pournima",
+      "title": "Satyanarayan Maha-Puja & Deep-Aradhana",
+      "timings": "05:30 PM – 08:30 PM",
+      "note": "Collective Satyanarayan katha in the Sabhamandap; RSVP recommended."
+    },
+    {
+      "day": "Sankashti Chaturthi",
+      "title": "Atharvashirsha Avartan & Chandrodaya Aarti",
+      "timings": "06:30 PM till Moonrise",
+      "note": "Modak naivedya and moonrise aarti in the main courtyard."
+    }
+  ],
+  "guidelines": [
+    "Traditional or modest attire (saree, salwar-kameez, kurta, dhoti, or full-length trousers) is kindly requested inside the Garbhagriha.",
+    "Complimentary footwear stand and drinking water stations are available near the East Gopuram gate.",
+    "Photography and mobile phones on loud ringers are restricted inside the inner sanctum to preserve quietude.",
+    "Wheelchair assistance and priority darshan lane are available for senior citizens and differently-abled devotees."
+  ]
+}

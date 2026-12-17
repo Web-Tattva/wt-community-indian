@@ -1,0 +1,130 @@
+[
+  {
+    "slug": "nitya-annadaan-seva",
+    "title": "Nitya Annadaan Maha-Seva",
+    "category": "Annadaan",
+    "summary": "Daily sattvic bhojan prasad served with warmth to over 1,200 visiting devotees, pilgrims, and senior citizens.",
+    "description": [
+      "Annadaan is revered in our tradition as the highest form of daan. Every afternoon and evening, the Shri Padmanabha Annakshetra prepares freshly cooked sattvic meals using locally sourced grains, pure ghee, and seasonal vegetables.",
+      "Your contribution sponsors an entire day of prasadam, supports kitchen equipment upgrades, and ensures no visitor leaves the temple premises hungry."
+    ],
+    "icon": "utensils",
+    "image": {
+      "src": "/images/cause-annadaan.webp",
+      "alt": "Fresh marigold garlands and sacred offerings prepared for Nitya Annadaan Seva",
+      "width": 1200,
+      "height": 900
+    },
+    "goalInr": 1200000,
+    "raisedInr": 875000,
+    "supporters": 418,
+    "suggestedAmounts": [501, 1100, 2501, 5100],
+    "sevaDakshina": 1100,
+    "benefits": [
+      "Sponsor 100+ sattvic meals in your family's name or on a special tithi",
+      "Sankalp performed during Madhyanha Maha-Naivedya",
+      "Instant 80G tax-exemption receipt with trust PAN details"
+    ],
+    "featured": true,
+    "seo": {
+      "title": "Nitya Annadaan Maha-Seva",
+      "description": "Sponsor daily sattvic prasadam meals at Shri Padmanabha Seva Mandir, Pune. 80G tax-exempt seva."
+    }
+  },
+  {
+    "slug": "kamadhenu-gaushala-seva",
+    "title": "Kamadhenu Gaushala Fodder & Care",
+    "category": "Gaushala",
+    "summary": "Sheltering 65+ indigenous Gir and Khillar cows with nutritious green fodder, clean water, and veterinary care.",
+    "description": [
+      "Our temple gaushala on the outskirts of Pune cares for rescued and retired indigenous cows. Fresh organic fodder, mineral supplements, and regular veterinary check-ups are provided year-round.",
+      "Devotees may sponsor monthly Gau-Gras, green fodder loads, or medical care for calves and senior cows."
+    ],
+    "icon": "paw-print",
+    "image": {
+      "src": "/images/cause-gaushala.webp",
+      "alt": "Indigenous Gir cow cared for at Kamadhenu Gaushala",
+      "width": 1200,
+      "height": 900
+    },
+    "goalInr": 850000,
+    "raisedInr": 612000,
+    "supporters": 284,
+    "suggestedAmounts": [501, 1100, 2100, 5100],
+    "sevaDakshina": 2100,
+    "benefits": [
+      "Monthly Gau-Gras seva with Panchagavya prasadam",
+      "Supports veterinary care and shaded shelter expansion",
+      "Eligible for Section 80G income tax deduction"
+    ],
+    "featured": true,
+    "seo": {
+      "title": "Kamadhenu Gaushala Seva",
+      "description": "Support indigenous Gir cow care, green fodder, and shelter at Kamadhenu Gaushala, Pune."
+    }
+  },
+  {
+    "slug": "ved-pathshala-scholarship",
+    "title": "Gurukul & Ved Pathshala Vidya Nidhi",
+    "category": "Vedic Education",
+    "summary": "Full residential scholarships, Sanskrit texts, and stipends for 40 young scholars learning Vedic chanting and shastras.",
+    "description": [
+      "Preserving oral Vedic traditions requires dedicated mentorship. Our Pathshala provides free lodging, sattvic meals, traditional attire, and palm-leaf & print study materials to students from rural Maharashtra.",
+      "Every scholarship fund contribution helps sustain ancient Sanskrit grammar, Rigveda & Yajurveda recitation, and temple music."
+    ],
+    "icon": "book-open",
+    "image": {
+      "src": "/images/cause-vedpathshala.webp",
+      "alt": "Traditional Sanskrit palm-leaf manuscript preserved for Vedic studies",
+      "width": 1200,
+      "height": 631
+    },
+    "goalInr": 600000,
+    "raisedInr": 445000,
+    "supporters": 196,
+    "suggestedAmounts": [1100, 2501, 5100, 11000],
+    "sevaDakshina": 5100,
+    "benefits": [
+      "Supports one month of books, meals, and tuition for a Pathshala student",
+      "Quarterly progress bulletin shared with patrons",
+      "80G certified charitable education contribution"
+    ],
+    "featured": true,
+    "seo": {
+      "title": "Ved Pathshala Vidya Nidhi",
+      "description": "Sponsor Vedic education, Sanskrit texts, and residential scholarships for Pathshala scholars."
+    }
+  },
+  {
+    "slug": "mandap-deepstambh-restoration",
+    "title": "Heritage Mandap & Deepstambh Restoration",
+    "category": "Heritage",
+    "summary": "Conserving the 19th-century carved basalt Sabhamandap, brass Deepstambh, and rainwater harvesting kund.",
+    "description": [
+      "Built in 1884 in traditional Maratha-Deccan stone architecture, the temple Sabhamandap and towering Deepstambh require gentle lime-mortar conservation and brass lamp restoration.",
+      "Traditional sthapati artisans are restoring weathered carvings while keeping the original stone character intact."
+    ],
+    "icon": "building",
+    "image": {
+      "src": "/images/cause-renovation.webp",
+      "alt": "Intricately carved heritage temple stone architecture",
+      "width": 800,
+      "height": 600
+    },
+    "goalInr": 1500000,
+    "raisedInr": 980000,
+    "supporters": 312,
+    "suggestedAmounts": [1100, 2501, 5100, 11000],
+    "sevaDakshina": 5100,
+    "benefits": [
+      "Patron name inscribed in the Trust Heritage Register",
+      "Preserves 140-year-old Deccan stone craftsmanship",
+      "Includes traditional copper kalash & brass lamp upkeep"
+    ],
+    "featured": false,
+    "seo": {
+      "title": "Heritage Mandap Restoration",
+      "description": "Contribute to the conservation of our 1884 carved stone Sabhamandap and Deepstambh."
+    }
+  }
+]

@@ -85,6 +85,12 @@ export const CATEGORY_SCHEMA_TYPES = {
 
   // Other local services
   laundry: "DryCleaningOrLaundry",
+
+  // Temples, NGOs, Community & Events
+  temple: ["LocalBusiness", "HinduTemple"],
+  ngo: ["LocalBusiness", "NGO"],
+  community: ["LocalBusiness", "Organization"],
+  museum: ["LocalBusiness", "Museum"],
 } as const satisfies Record<string, string | readonly string[]>;
 
 export type BusinessCategory = keyof typeof CATEGORY_SCHEMA_TYPES;

@@ -1,5 +1,20 @@
 [
-  { "name": "Asha Patil", "role": "Founder", "bio": "Started the business in 2015 and still leads every new project.", "sample": true },
-  { "name": "Rahul Deshmukh", "role": "Operations lead", "bio": "Makes sure every visit happens on time and to standard.", "sample": true },
-  { "name": "Neha Kulkarni", "role": "Customer care", "bio": "Your first point of contact for bookings and questions.", "sample": true }
+  {
+    "name": "Acharya Raghavendra Shastri",
+    "role": "Pradhan Archaka & Ved Pathshala Head",
+    "bio": "32 years of Rigveda & Agama tradition mentorship, guiding daily rituals and Pathshala scholars.",
+    "sample": true
+  },
+  {
+    "name": "Smt. Vasudha Kulkarni",
+    "role": "Managing Trustee, Annakshetra & 80G Trust",
+    "bio": "Oversees daily Annadaan kitchen operations, statutory audits, and transparent donor reporting.",
+    "sample": true
+  },
+  {
+    "name": "Shri Madhavrao Deshpande",
+    "role": "Trustee, Gaushala & Heritage Conservation",
+    "bio": "Leads Kamadhenu Gaushala welfare and traditional lime-mortar restoration of the 1884 mandap.",
+    "sample": true
+  }
 ]

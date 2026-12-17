@@ -1,7 +1,22 @@
 [
-  { "question": "Which areas do you serve?", "answer": "We serve all of Pune and nearby areas. Message us your location and we will confirm availability." },
-  { "question": "How do I book?", "answer": "Call us, send a WhatsApp message or use the contact form. We will confirm a time slot that suits you." },
-  { "question": "How much does it cost?", "answer": "Prices depend on the service. You always get a clear quote before any work starts, with no hidden charges." },
-  { "question": "Which payment methods do you accept?", "answer": "We accept UPI, cards, bank transfer and cash." },
-  { "question": "Can I reschedule?", "answer": "Yes. Let us know at least a few hours in advance and we will find a new slot." }
+  {
+    "question": "Are donations eligible for Section 80G income tax exemption?",
+    "answer": "Yes. Shri Padmanabha Seva Mandir Trust is registered under Section 12A and Section 80G of the Income Tax Act. Enter your 10-character PAN during donation to receive an instant 80G receipt."
+  },
+  {
+    "question": "What are the daily Darshan and Aarti timings?",
+    "answer": "The temple opens at 05:30 AM for Kakad Aarti. Morning Darshan runs until 12:15 PM, followed by Madhyanha Aarti at 12:30 PM. Evening Darshan is from 04:00 PM to 09:30 PM, with Sandhya Maha-Aarti at 07:00 PM."
+  },
+  {
+    "question": "Do I need a prior booking for regular Darshan or Annadaan Prasad?",
+    "answer": "No prior booking is needed for daily Sarva Darshan or afternoon Annakshetra prasad. For special festival events, Ekadashi Rudrabhishek, or Seva Passes, you can RSVP online on our Events page."
+  },
+  {
+    "question": "How can I volunteer for Annadaan, Gaushala, or festival seva?",
+    "answer": "Visit the Volunteer page and choose your preferred seva area and weekend or weekday availability. Our Seva Coordinator will reach out within 48 hours with orientation details."
+  },
+  {
+    "question": "Is there wheelchair access and senior citizen assistance?",
+    "answer": "Yes. The East Gopuram entrance is step-free with ramp access into the main Sabhamandap, and volunteers assist senior citizens with priority darshan."
+  }
 ]

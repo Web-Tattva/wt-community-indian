@@ -1,8 +1,74 @@
 [
-  { "src": "/images/placeholder-gallery-1.webp", "alt": "Sample photo 1", "width": 1200, "height": 900, "caption": "Recent project" },
-  { "src": "/images/placeholder-gallery-2.webp", "alt": "Sample photo 2", "width": 1200, "height": 900, "caption": "Our workspace" },
-  { "src": "/images/placeholder-gallery-3.webp", "alt": "Sample photo 3", "width": 1200, "height": 900, "caption": "Team at work" },
-  { "src": "/images/placeholder-gallery-4.webp", "alt": "Sample photo 4", "width": 1200, "height": 900, "caption": "Before and after" },
-  { "src": "/images/placeholder-gallery-5.webp", "alt": "Sample photo 5", "width": 1200, "height": 900, "caption": "Happy customer" },
-  { "src": "/images/placeholder-gallery-6.webp", "alt": "Sample photo 6", "width": 1200, "height": 900, "caption": "Quality check" }
+  {
+    "src": "/images/hero-temple.webp",
+    "alt": "Sacred brass bell at the entrance of the stone sanctum",
+    "width": 1200,
+    "height": 1951,
+    "category": "Architecture",
+    "title": "Sanctum Brass Bell",
+    "caption": "Historic cast-brass ghanta at the East Sabhamandap entrance"
+  },
+  {
+    "src": "/images/about-temple.webp",
+    "alt": "Carved temple gopuram and stone courtyard in morning sunlight",
+    "width": 960,
+    "height": 991,
+    "category": "Architecture",
+    "title": "Shikhara & Courtyard",
+    "caption": "Morning sunlight over the restored Deccan stone shikhara"
+  },
+  {
+    "src": "/images/event-deepotsav.webp",
+    "alt": "Illuminated earthen diyas arranged during Deepotsav",
+    "width": 1200,
+    "height": 997,
+    "category": "Festivals",
+    "title": "Kartik Deepotsav",
+    "caption": "1,008 sesame-oil diyas lit around the courtyard Deepstambh"
+  },
+  {
+    "src": "/images/event-aarti.webp",
+    "alt": "Evening Maha-Aarti ceremony with camphor and brass lamps",
+    "width": 1200,
+    "height": 1800,
+    "category": "Seva & Aarti",
+    "title": "Sandhya Maha-Aarti",
+    "caption": "Daily 07:00 PM evening aarti witnessed by devotees and streamed live"
+  },
+  {
+    "src": "/images/cause-annadaan.webp",
+    "alt": "Fresh marigold garlands prepared for festival seva",
+    "width": 1200,
+    "height": 900,
+    "category": "Festivals",
+    "title": "Pushpa Shringar Seva",
+    "caption": "Fresh marigold and tulsi garlands woven every dawn by volunteers"
+  },
+  {
+    "src": "/images/cause-gaushala.webp",
+    "alt": "Indigenous Gir cow at Kamadhenu Gaushala",
+    "width": 1200,
+    "height": 900,
+    "category": "Seva & Aarti",
+    "title": "Kamadhenu Gaushala",
+    "caption": "65+ indigenous Gir and Khillar cows cared for with green fodder"
+  },
+  {
+    "src": "/images/cause-vedpathshala.webp",
+    "alt": "Ancient Sanskrit palm-leaf manuscript at the temple library",
+    "width": 1200,
+    "height": 631,
+    "category": "Pathshala",
+    "title": "Vedic Manuscript Archive",
+    "caption": "Preserved palm-leaf shastra manuscripts studied at our Pathshala"
+  },
+  {
+    "src": "/images/gallery-heritage.webp",
+    "alt": "Ancient carved stone temple pillars and rock-cut heritage",
+    "width": 1008,
+    "height": 756,
+    "category": "Architecture",
+    "title": "Deccan Stone Craftsmanship",
+    "caption": "Traditional sthapati stonework inspiring our Sabhamandap conservation"
+  }
 ]

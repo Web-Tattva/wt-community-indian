@@ -1,22 +1,12 @@
-import { Inter, Plus_Jakarta_Sans } from "next/font/google";
+import { pairing } from "./font-pairings/heritage";
 
 /**
- * Fonts are self-hosted at build time by next/font (no request to Google from the browser).
- * To change a font: swap the import and keep the `variable` names, which
- * src/app/globals.css maps to `font-sans` (body) and `font-heading`.
- * next/font needs literal options, so fonts live here and not in tokens.ts.
+ * Active font pairing. Swap the import path above to switch pairings:
+ *   ./font-pairings/heritage  (default: Eczar + Hind, Devanagari-friendly)
+ *   ./font-pairings/festive   (Rozha One + Poppins, Devanagari-friendly)
+ *
+ * Only the active pairing is imported so next/font does not preload unused fonts.
  */
-export const fontBody = Inter({
-  subsets: ["latin"],
-  display: "swap",
-  variable: "--wt-font-body",
-});
-
-export const fontHeading = Plus_Jakarta_Sans({
-  subsets: ["latin"],
-  display: "swap",
-  weight: ["600", "700", "800"],
-  variable: "--wt-font-heading",
-});
-
+export const fontBody = pairing.body;
+export const fontHeading = pairing.heading;
 export const fontVariables = `${fontBody.variable} ${fontHeading.variable}`;

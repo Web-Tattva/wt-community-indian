@@ -1,5 +1,23 @@
 [
-  { "name": "Priya S.", "location": "Kothrud", "quote": "On time, polite and the price was exactly what they quoted. Highly recommended.", "rating": 5, "sample": true },
-  { "name": "Amit K.", "location": "Baner", "quote": "Booked on WhatsApp in the morning and the job was done the same afternoon.", "rating": 5, "sample": true },
-  { "name": "Sneha R.", "location": "Viman Nagar", "quote": "Clear explanations and great follow-up. We have signed up for the annual plan.", "rating": 4, "sample": true }
+  {
+    "name": "Anand & Meera Joshi",
+    "location": "Kothrud, Pune",
+    "quote": "We sponsored Nitya Annadaan on our parents' anniversary. The sankalp was performed with utmost devotion and we received our 80G receipt immediately.",
+    "rating": 5,
+    "sample": true
+  },
+  {
+    "name": "Dr. Subramanian Iyer",
+    "location": "Bengaluru",
+    "quote": "Even while living outside Maharashtra, the daily Sandhya Aarti livestream keeps our family connected to the temple.",
+    "rating": 5,
+    "sample": true
+  },
+  {
+    "name": "Pranali Gokhale",
+    "location": "Sadashiv Peth, Pune",
+    "quote": "Volunteering during Kartik Deepotsav was deeply fulfilling. Everything from queue management to prasad distribution was calm and well-organised.",
+    "rating": 5,
+    "sample": true
+  }
 ]

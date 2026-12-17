@@ -1,44 +1,41 @@
 /**
  * Data access layer. THE ONLY place that knows where content comes from.
  *
- * Today every function reads local JSON (content/*.json, data/*.json) and validates it
- * with the zod schemas in ./schema.ts. Later a backend can replace the bodies of these
- * functions (fetch from an API/CMS/DB) without touching any page or component,
- * as long as the return types stay the same.
- *
- * Rules:
- * - Pages and components never import JSON directly. They call these functions.
- * - Every getter is async, even though JSON is synchronous today.
- * - Server-only. Never import this file from a client component: it would bundle the
- *   content JSON into browser JS. Form submission lives in ./forms.ts (client-safe).
+ * Server-only. Never import this file from a client component.
  */
 import { z } from "zod";
 
 import {
+  causesSchema,
+  eventsSchema,
   faqsSchema,
   gallerySchema,
   legalSchema,
-  servicesSchema,
+  liveSchema,
+  reportsSchema,
   siteSchema,
   statsSchema,
   teamSchema,
   testimonialsSchema,
+  timingsSchema,
+  trustBadgesSchema,
+  type Cause,
   type Faq,
   type GalleryItem,
   type LegalKey,
   type LegalPage,
-  type Service,
+  type LiveData,
+  type ReportItem,
   type Site,
   type Stat,
   type TeamMember,
+  type TempleEvent,
   type Testimonial,
+  type TimingsData,
+  type TrustBadge,
   type UiStrings,
 } from "./schema";
 import { fillTemplate } from "./template";
-
-/* -------------------------------------------------------------------------- */
-/* Loading + validation                                                       */
-/* -------------------------------------------------------------------------- */
 
 function parse<T extends z.ZodType>(file: string, schema: T, data: unknown): z.output<T> {
   const result = schema.safeParse(data);
@@ -48,12 +45,11 @@ function parse<T extends z.ZodType>(file: string, schema: T, data: unknown): z.o
   return result.data;
 }
 
-/** Load + validate once per process. */
 function once<T>(load: () => Promise<T>): () => Promise<T> {
   let cached: Promise<T> | undefined;
   return () => {
     cached ??= load().catch((error: unknown) => {
-      cached = undefined; // do not cache failures
+      cached = undefined;
       throw error;
     });
     return cached;
@@ -66,8 +62,23 @@ const loadSite = once(async () =>
 const loadLegal = once(async () =>
   parse("content/legal.json", legalSchema, (await import("@content/legal.json")).default),
 );
-const loadServices = once(async () =>
-  parse("data/services.json", servicesSchema, (await import("@data/services.json")).default),
+const loadCauses = once(async () =>
+  parse("data/causes.json", causesSchema, (await import("@data/causes.json")).default),
+);
+const loadEvents = once(async () =>
+  parse("data/events.json", eventsSchema, (await import("@data/events.json")).default),
+);
+const loadTimings = once(async () =>
+  parse("data/timings.json", timingsSchema, (await import("@data/timings.json")).default),
+);
+const loadReports = once(async () =>
+  parse("data/reports.json", reportsSchema, (await import("@data/reports.json")).default),
+);
+const loadLive = once(async () =>
+  parse("data/live.json", liveSchema, (await import("@data/live.json")).default),
+);
+const loadTrustBadges = once(async () =>
+  parse("data/trust-badges.json", trustBadgesSchema, (await import("@data/trust-badges.json")).default),
 );
 const loadTeam = once(async () =>
   parse("data/team.json", teamSchema, (await import("@data/team.json")).default),
@@ -89,10 +100,6 @@ const loadStats = once(async () =>
   parse("data/stats.json", statsSchema, (await import("@data/stats.json")).default),
 );
 
-/* -------------------------------------------------------------------------- */
-/* Site                                                                       */
-/* -------------------------------------------------------------------------- */
-
 export async function getSite(): Promise<Site> {
   return loadSite();
 }
@@ -105,7 +112,6 @@ export async function getPage<K extends keyof Site["pages"]>(key: K): Promise<Si
   return (await loadSite()).pages[key];
 }
 
-/** Values available to {{placeholders}} in legal.json and {name}/{year} in site.json strings. */
 export async function getTemplateVars(): Promise<Record<string, string>> {
   const site = await loadSite();
   const a = site.contact.address;
@@ -127,20 +133,44 @@ export async function getTemplateVars(): Promise<Record<string, string>> {
   };
 }
 
-/* -------------------------------------------------------------------------- */
-/* Collections                                                                */
-/* -------------------------------------------------------------------------- */
-
-export async function getServices(): Promise<Service[]> {
-  return loadServices();
+export async function getCauses(): Promise<Cause[]> {
+  return loadCauses();
 }
 
-export async function getFeaturedServices(): Promise<Service[]> {
-  return (await loadServices()).filter((s) => s.featured);
+export async function getFeaturedCauses(): Promise<Cause[]> {
+  return (await loadCauses()).filter((c) => c.featured);
 }
 
-export async function getService(slug: string): Promise<Service | undefined> {
-  return (await loadServices()).find((s) => s.slug === slug);
+export async function getCause(slug: string): Promise<Cause | undefined> {
+  return (await loadCauses()).find((c) => c.slug === slug);
+}
+
+export async function getEvents(): Promise<TempleEvent[]> {
+  return loadEvents();
+}
+
+export async function getFeaturedEvents(): Promise<TempleEvent[]> {
+  return (await loadEvents()).filter((e) => e.featured);
+}
+
+export async function getEvent(slug: string): Promise<TempleEvent | undefined> {
+  return (await loadEvents()).find((e) => e.slug === slug);
+}
+
+export async function getTimings(): Promise<TimingsData> {
+  return loadTimings();
+}
+
+export async function getReports(): Promise<ReportItem[]> {
+  return loadReports();
+}
+
+export async function getLive(): Promise<LiveData> {
+  return loadLive();
+}
+
+export async function getTrustBadges(): Promise<TrustBadge[]> {
+  return loadTrustBadges();
 }
 
 export async function getTeam(): Promise<TeamMember[]> {
@@ -163,30 +193,6 @@ export async function getStats(): Promise<Stat[]> {
   return loadStats();
 }
 
-/** Collections whose items have a slug and can be fetched one by one. */
-type SluggedCollections = {
-  services: Service;
-};
-
-const itemResolvers: {
-  [C in keyof SluggedCollections]: (slug: string) => Promise<SluggedCollections[C] | undefined>;
-} = {
-  services: getService,
-};
-
-/** Generic single-item lookup by slug. Returns undefined when not found. */
-export async function getItem<C extends keyof SluggedCollections>(
-  collection: C,
-  slug: string,
-): Promise<SluggedCollections[C] | undefined> {
-  const resolve: (slug: string) => Promise<SluggedCollections[C] | undefined> = itemResolvers[collection];
-  return resolve(slug);
-}
-
-/* -------------------------------------------------------------------------- */
-/* Legal pages                                                                */
-/* -------------------------------------------------------------------------- */
-
 function fillLegalPage(page: LegalPage, vars: Record<string, string>): LegalPage {
   const fill = (s: string) => fillTemplate(s, vars, `content/legal.json (${page.key})`);
   return {
@@ -202,7 +208,6 @@ function fillLegalPage(page: LegalPage, vars: Record<string, string>): LegalPage
   };
 }
 
-/** Legal pages enabled in site.json compliance.legalPages, with placeholders filled in. */
 export async function getLegalPages(): Promise<LegalPage[]> {
   const [site, legal, vars] = await Promise.all([loadSite(), loadLegal(), getTemplateVars()]);
   const enabled = site.compliance.legalPages;

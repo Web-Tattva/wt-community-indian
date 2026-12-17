@@ -1,82 +1,105 @@
 {
-  "url": "https://example.com",
+  "url": "https://padmanabhaseva.example.org",
   "locale": "en-IN",
   "business": {
-    "name": "Sample Business",
-    "legalName": "Sample Business Private Limited",
-    "tagline": "Reliable local service, done right.",
-    "description": "Sample Business is a trusted local service provider in Pune. We help families and businesses with friendly, on-time and fairly priced service.",
-    "category": "general",
-    "foundedYear": 2015,
-    "priceRange": "₹₹"
+    "name": "Shri Padmanabha Seva Mandir",
+    "legalName": "Shri Padmanabha Seva Mandir Charitable Trust",
+    "tagline": "Sacred Tradition, Daily Annadaan & Community Seva Since 1884",
+    "description": "A heritage temple and registered 80G charitable trust in Pune dedicated to daily darshan, Nitya Annadaan, Kamadhenu Gaushala, Ved Pathshala, and community festivals.",
+    "category": "temple",
+    "foundedYear": 1884,
+    "priceRange": "₹"
   },
   "contact": {
-    "phone": "+91 98765 43210",
-    "whatsapp": "919876543210",
-    "whatsappMessage": "Hi {name}, I found you on your website and would like to know more.",
-    "email": "hello@example.com",
+    "phone": "+91 20 2445 8108",
+    "whatsapp": "912024458108",
+    "whatsappMessage": "Namaste! I would like information about Darshan, Seva or Donations at {name}.",
+    "email": "seva@padmanabhaseva.example.org",
     "address": {
-      "street": "Office 101, Sample Plaza, FC Road",
-      "locality": "Shivajinagar",
+      "street": "412 Narayan Peth, Near Tilak Mandir Lane",
+      "locality": "Sadashiv Peth",
       "city": "Pune",
       "region": "Maharashtra",
-      "postalCode": "411005",
+      "postalCode": "411030",
       "country": "India",
       "countryCode": "IN"
     },
     "geo": {
-      "lat": 18.5308,
-      "lng": 73.8475
+      "lat": 18.5158,
+      "lng": 73.8502
     },
     "hours": [
-      { "days": ["Mo", "Tu", "We", "Th", "Fr"], "opens": "09:30", "closes": "19:00" },
-      { "days": ["Sa"], "opens": "10:00", "closes": "16:00" }
+      { "days": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"], "opens": "05:30", "closes": "21:30" }
     ],
-    "hoursNote": "Closed on Sundays and public holidays."
+    "hoursNote": "Afternoon Sanctum Rest: 01:00 PM – 04:00 PM (Open all day on Ekadashi)"
   },
   "social": [
-    { "platform": "facebook", "url": "https://www.facebook.com/", "label": "Facebook" },
-    { "platform": "instagram", "url": "https://www.instagram.com/", "label": "Instagram" },
-    { "platform": "youtube", "url": "https://www.youtube.com/", "label": "YouTube" },
-    { "platform": "linkedin", "url": "https://www.linkedin.com/", "label": "LinkedIn" }
+    { "platform": "youtube", "url": "https://www.youtube.com/@padmanabhasevapune", "label": "YouTube Live Darshan" },
+    { "platform": "instagram", "url": "https://www.instagram.com/padmanabhasevapune", "label": "Instagram" },
+    { "platform": "facebook", "url": "https://www.facebook.com/padmanabhasevapune", "label": "Facebook" }
   ],
   "youtube": {
-    "channelUrl": "https://www.youtube.com/",
-    "featuredVideoId": "aqz-KE-bpKQ",
-    "featuredVideoTitle": "A short look at how we work"
+    "channelUrl": "https://www.youtube.com/@padmanabhasevapune",
+    "featuredVideoId": "jfKfPfyJRdk",
+    "featuredVideoTitle": "Live Garbhagriha Darshan & Sandhya Maha-Aarti"
   },
   "nav": {
     "main": [
       { "label": "Home", "href": "/" },
+      { "label": "Causes & Sevas", "href": "/causes" },
+      { "label": "Events", "href": "/events" },
+      { "label": "Timings", "href": "/timings" },
+      { "label": "Live", "href": "/live" },
       { "label": "About", "href": "/about" },
-      { "label": "Services", "href": "/services" },
-      { "label": "Gallery", "href": "/gallery" },
-      { "label": "FAQ", "href": "/faq" },
       { "label": "Contact", "href": "/contact" }
     ],
-    "cta": { "label": "Book a visit", "href": "/contact" }
+    "cta": { "label": "Donate / Seva", "href": "/donate" }
   },
   "footer": {
-    "about": "Friendly, reliable local service in Pune since 2015. Call or WhatsApp us any working day.",
+    "about": "Shri Padmanabha Seva Mandir Charitable Trust (Reg. E-4821/Pune) serves devotees and the Pune community through daily Annadaan, Gaushala care, Vedic education, and cultural utsavs.",
     "columns": [
       {
-        "title": "Explore",
+        "title": "Temple & Seva",
         "links": [
-          { "label": "About us", "href": "/about" },
-          { "label": "Services", "href": "/services" },
-          { "label": "Gallery", "href": "/gallery" },
-          { "label": "FAQ", "href": "/faq" },
-          { "label": "Contact", "href": "/contact" }
+          { "label": "Darshan & Aarti Timings", "href": "/timings" },
+          { "label": "Causes & Sevas", "href": "/causes" },
+          { "label": "Donate (80G Tax Exempt)", "href": "/donate" },
+          { "label": "Live Darshan", "href": "/live" }
+        ]
+      },
+      {
+        "title": "Community",
+        "links": [
+          { "label": "Festivals & Events", "href": "/events" },
+          { "label": "Volunteer Seva", "href": "/volunteer" },
+          { "label": "Photo Gallery", "href": "/gallery" },
+          { "label": "Reports & Downloads", "href": "/reports" }
+        ]
+      },
+      {
+        "title": "Trust & Info",
+        "links": [
+          { "label": "Heritage & History", "href": "/about" },
+          { "label": "Frequently Asked Questions", "href": "/faq" },
+          { "label": "Contact Office", "href": "/contact" }
         ]
       }
     ],
     "copyright": "© {year} {name}. All rights reserved."
   },
   "seo": {
-    "titleTemplate": "%s | Sample Business",
-    "defaultTitle": "Sample Business | Reliable local service in Pune",
-    "description": "Sample Business offers reliable, fairly priced local services in Pune. Call or WhatsApp to book a visit.",
-    "keywords": ["local service Pune", "Sample Business", "Pune"],
+    "titleTemplate": "%s | Shri Padmanabha Seva Mandir, Pune",
+    "defaultTitle": "Shri Padmanabha Seva Mandir | Temple, Annadaan & Community Seva, Pune",
+    "description": "Experience sacred daily darshan, book online sevas, support 80G tax-exempt Annadaan and Gaushala causes, view festival calendars, and watch Live Aarti from Pune.",
+    "keywords": [
+      "temple pune",
+      "annadaan seva",
+      "80g temple donation",
+      "aarti timings pune",
+      "ved pathshala",
+      "gaushala seva",
+      "live darshan"
+    ],
     "noindex": true
   },
   "compliance": {
@@ -87,8 +110,13 @@
       "refund": true,
       "shipping": false
     },
-    "legalLastUpdated": "2026-12-01",
-    "jurisdiction": "Pune, Maharashtra"
+    "legalLastUpdated": "2026-04-01",
+    "jurisdiction": "Pune, Maharashtra",
+    "gstin": "80G/12A Reg: AAATS4821P/2025",
+    "grievanceOfficer": {
+      "name": "Smt. Vasudha Kulkarni",
+      "email": "trustee@padmanabhaseva.example.org"
+    }
   },
   "features": {
     "lite": false,
@@ -98,156 +126,423 @@
     "themeToggle": true
   },
   "theme": {
-    "defaultMode": "light"
+    "defaultMode": "light",
+    "colorPreset": "sindoor"
   },
   "demoBadge": {
     "enabled": true,
-    "label": "Demo website by Web Tattva",
-    "href": "https://webtattva.com"
+    "label": "Web Tattva Template Demo",
+    "href": "https://webtattva.in"
   },
   "forms": {
     "endpoint": ""
   },
+  "blocks": {
+    "trustBadges": {
+      "eyebrow": "Sacred Accountability",
+      "title": "Devotion Guided by Transparency",
+      "subtitle": "Every offering supports daily temple rituals, free meals, and community welfare."
+    },
+    "causes": {
+      "eyebrow": "Seva & Causes",
+      "title": "Support Our Active Seva Initiatives",
+      "subtitle": "Sponsor daily Annadaan, Gaushala fodder, Vedic scholarships, or heritage conservation with instant 80G receipts."
+    },
+    "events": {
+      "eyebrow": "Utsav & Satsang",
+      "title": "Upcoming Temple Festivals & Gatherings",
+      "subtitle": "Reserve free community RSVPs or Seva Passes for upcoming pujas and cultural evenings."
+    },
+    "timings": {
+      "eyebrow": "Nitya Vidhi",
+      "title": "Daily Darshan & Aarti Schedule",
+      "subtitle": "Plan your visit around morning Kakad Aarti, midday Naivedya, and evening Sandhya Aarti."
+    },
+    "stats": {
+      "eyebrow": "Community Impact",
+      "title": "Seva in Numbers",
+      "subtitle": "Sustained by thousands of devotees and dedicated volunteers across Pune."
+    },
+    "gallery": {
+      "eyebrow": "Darshan & Moments",
+      "title": "Glimpses of Temple Life",
+      "subtitle": "Sacred architecture, festival deepotsavs, and daily seva across the seasons."
+    },
+    "testimonials": {
+      "eyebrow": "Devotee Reflections",
+      "title": "Voices from Our Sangha",
+      "subtitle": "Experiences shared by patrons, pilgrims, and community volunteers."
+    },
+    "live": {
+      "eyebrow": "Pratyaksha Darshan",
+      "title": "Watch Live Darshan & Sandhya Aarti",
+      "subtitle": "Join the sanctum prayers from anywhere in the world during daily broadcast hours."
+    },
+    "team": {
+      "eyebrow": "Trust & Purohit Mandal",
+      "title": "Stewards of the Mandir",
+      "subtitle": "Vedic acharyas and community trustees guiding rituals and charitable governance."
+    },
+    "faq": {
+      "eyebrow": "Visitor Guide",
+      "title": "Frequently Asked Questions",
+      "subtitle": "Everything you need to know about darshan, 80G receipts, and volunteering."
+    },
+    "volunteerCta": {
+      "eyebrow": "Kar Seva",
+      "title": "Offer Your Time as a Temple Volunteer",
+      "subtitle": "Serve in the Annakshetra kitchen, assist senior devotees during festivals, or teach at weekend cultural workshops.",
+      "primary": { "label": "Join Volunteer Seva", "href": "/volunteer" },
+      "secondary": { "label": "View Annual Reports", "href": "/reports" },
+      "highlights": [
+        "Weekend & festival flexible shifts",
+        "Annakshetra & crowd-care teams",
+        "Youth cultural & heritage circle"
+      ]
+    },
+    "cta": {
+      "title": "Sponsor a Sacred Seva Today",
+      "subtitle": "Every contribution—one-time or monthly—receives an instant 80G tax-exemption receipt.",
+      "primary": { "label": "Donate with 80G Receipt", "href": "/donate" },
+      "secondary": { "label": "Contact Temple Office", "href": "/contact" }
+    }
+  },
   "pages": {
     "home": {
       "seo": {
-        "title": "Reliable local service in Pune",
-        "description": "Sample Business offers reliable, fairly priced local services in Pune. Call or WhatsApp to book a visit."
+        "title": "Shri Padmanabha Seva Mandir | Temple, Annadaan & Community Seva",
+        "description": "Official portal for Shri Padmanabha Seva Mandir, Pune. Daily Darshan & Aarti timings, online Seva & 80G donations, festival calendar, and Live Aarti."
       },
+      "sections": [
+        "hero",
+        "countdown",
+        "rangoli",
+        "trustBadges",
+        "causes",
+        "timings",
+        "events",
+        "stats",
+        "gallery",
+        "volunteerCta",
+        "testimonials",
+        "faq",
+        "cta"
+      ],
       "hero": {
-        "eyebrow": "Serving Pune since 2015",
-        "title": "Reliable local service, done right the first time",
-        "subtitle": "Friendly experts, honest prices and on-time visits. Tell us what you need and we will take it from there.",
-        "primaryCta": { "label": "Book a visit", "href": "/contact" },
-        "secondaryCta": { "label": "Our services", "href": "/services" },
-        "highlights": ["Same-week appointments", "Transparent pricing", "Trained, verified staff"],
+        "eyebrow": "Est. 1884 • Sadashiv Peth, Pune",
+        "title": "Where Sacred Tradition Meets Living Seva",
+        "subtitle": "Join daily Kakad & Sandhya Aarti, sponsor Nitya Annadaan for 1,200+ devotees, and celebrate timeless Indian festivals with our community.",
+        "primaryCta": { "label": "Donate / Book Seva", "href": "/donate" },
+        "secondaryCta": { "label": "Darshan Timings", "href": "/timings" },
+        "highlights": [
+          "Instant 80G Tax Receipt",
+          "Daily 1,200+ Free Meals",
+          "Live Aarti 07:00 PM IST"
+        ],
         "image": {
-          "src": "/images/placeholder-hero.webp",
-          "alt": "Illustration of our team at work",
+          "src": "/images/hero-temple.webp",
+          "alt": "Sacred brass bell inside Shri Padmanabha Seva Mandir sanctum",
           "width": 1200,
-          "height": 900
-        }
+          "height": 1951
+        },
+        "aartiCardTitle": "Today's Aarti & Darshan",
+        "aartiCardLink": { "label": "Full Schedule & Guidelines", "href": "/timings" }
       },
-      "services": {
-        "eyebrow": "What we do",
-        "title": "Services built around you",
-        "subtitle": "Pick a service to see what is included, or message us for something custom."
-      },
-      "stats": {
-        "title": "Trusted by our neighbours"
-      },
-      "testimonials": {
-        "eyebrow": "Reviews",
-        "title": "What our customers say"
-      },
-      "video": {
-        "eyebrow": "Watch",
-        "title": "See how we work",
-        "subtitle": "A two-minute look behind the scenes."
-      },
-      "faq": {
-        "eyebrow": "FAQ",
-        "title": "Questions, answered"
-      },
-      "cta": {
-        "title": "Ready when you are",
-        "subtitle": "Call, WhatsApp or send a message. We usually reply within an hour on working days.",
-        "primary": { "label": "Contact us", "href": "/contact" },
-        "secondary": { "label": "View services", "href": "/services" }
+      "countdown": {
+        "eyebrow": "Next Major Utsav",
+        "title": "Kartik Deepotsav & 1,008 Deep-Aradhana",
+        "subtitle": "Gather at the Deepstambh courtyard for collective diya lighting, Swasti Vachan, and Maha-Prasad.",
+        "eventSlug": "kartik-deepotsav-mahotsav",
+        "daysLabel": "Days",
+        "hoursLabel": "Hours",
+        "minsLabel": "Mins",
+        "secsLabel": "Secs",
+        "ctaLabel": "Reserve Free Pass"
       }
     },
     "about": {
       "seo": {
-        "title": "About us",
-        "description": "Meet the team behind Sample Business and learn how we work."
+        "title": "Heritage & History",
+        "description": "Discover the 140-year heritage of Shri Padmanabha Seva Mandir in Pune, our charitable trust values, and our Purohit Mandal."
       },
       "header": {
-        "title": "About Sample Business",
-        "subtitle": "A small, local team that cares about doing the job properly."
+        "title": "Sacred Heritage & Trust Story",
+        "subtitle": "Serving Pune since 1884 through Vedic devotion, Annadaan, and transparent community care."
       },
+      "sections": ["story", "rangoli", "values", "stats", "team", "cta"],
       "story": {
-        "title": "Our story",
+        "title": "From a 19th-Century Neighbourhood Shrine to a Living Seva Centre",
         "paragraphs": [
-          "We started in 2015 with one simple promise: turn up on time, explain things clearly and charge a fair price.",
-          "Today our team serves hundreds of homes and businesses across Pune, and most of our new customers come from word of mouth."
+          "Consecrated in 1884 in the cultural heart of Sadashiv Peth, Shri Padmanabha Seva Mandir began as a modest basalt-stone shrine built by local scholars, artisans, and merchants.",
+          "Over fourteen decades, the mandir grew into a registered public charitable trust uniting daily Vedic worship with practical community service—running an Annakshetra feeding over 1,200 visitors daily, sheltering indigenous cows at Kamadhenu Gaushala, and supporting 40 residential Ved Pathshala students."
         ],
         "image": {
-          "src": "/images/placeholder-about.webp",
-          "alt": "Our team in the office",
-          "width": 1200,
-          "height": 900
+          "src": "/images/about-temple.webp",
+          "alt": "Historic stone temple shikhara and morning courtyard",
+          "width": 960,
+          "height": 991
         }
       },
       "values": {
-        "eyebrow": "How we work",
-        "title": "What you can expect",
+        "eyebrow": "Dharma Pillars",
+        "title": "Our Guiding Principles",
+        "subtitle": "Rooted in Sanatana tradition and modern charitable accountability.",
         "items": [
-          { "icon": "clock", "title": "On time", "description": "We confirm a time slot and keep it." },
-          { "icon": "shield-check", "title": "Honest pricing", "description": "Clear quotes before any work starts." },
-          { "icon": "smile", "title": "Friendly team", "description": "Trained, verified and polite staff." }
+          {
+            "icon": "utensils",
+            "title": "Annadaan (Nourishment)",
+            "description": "Warm, freshly prepared sattvic prasad served with dignity to every pilgrim and neighbour."
+          },
+          {
+            "icon": "book-open",
+            "title": "Vidya Daan (Vedic Learning)",
+            "description": "Preserving oral Rigveda & Yajurveda traditions through residential Pathshala scholarships."
+          },
+          {
+            "icon": "paw-print",
+            "title": "Jiva Daya (Gaushala Care)",
+            "description": "Lifelong shelter, green fodder, and veterinary care for indigenous Gir and Khillar cattle."
+          },
+          {
+            "icon": "shield-check",
+            "title": "Paradarshita (Transparency)",
+            "description": "Openly published audited accounts, 80G/12A compliance, and annual impact reports."
+          }
         ]
-      },
-      "team": {
-        "eyebrow": "Team",
-        "title": "The people you will meet"
-      },
-      "stats": {
-        "title": "In numbers"
       }
     },
-    "services": {
+    "causes": {
       "seo": {
-        "title": "Services",
-        "description": "Explore the services offered by Sample Business in Pune."
+        "title": "Causes & Sevas",
+        "description": "Explore and sponsor Annadaan, Kamadhenu Gaushala, Ved Pathshala, and Heritage Restoration sevas with 80G tax benefits."
       },
       "header": {
-        "title": "Our services",
-        "subtitle": "Everything we offer, with clear pricing and no surprises."
+        "title": "Causes & Seva Initiatives",
+        "subtitle": "Track live progress across our temple's charitable missions and sponsor a seva in your family's name."
       },
+      "sections": ["causeCatalog", "rangoli", "trustBadges", "faq", "cta"],
       "detail": {
-        "featuresTitle": "What is included",
-        "ctaTitle": "Interested in this service?",
-        "ctaSubtitle": "Call or WhatsApp us and we will help you book a convenient slot."
+        "benefitsTitle": "What Your Seva Supports",
+        "ctaTitle": "Offer Your Seva Today",
+        "ctaSubtitle": "Choose a preset dakshina or enter any amount on the 80G donation page.",
+        "otherCausesTitle": "Other Active Causes"
       }
+    },
+    "donate": {
+      "seo": {
+        "title": "Donate & Book Seva (80G)",
+        "description": "Make a one-time or monthly seva offering with instant Section 80G tax-exemption receipt."
+      },
+      "header": {
+        "title": "Sacred Offering & 80G Donation",
+        "subtitle": "Select a seva cause, choose one-time or monthly support, and receive an instant 80G receipt."
+      },
+      "sections": ["donateFlow", "trustBadges", "faq"],
+      "flow": {
+        "presetAmounts": [501, 1100, 2501, 5100, 11000],
+        "defaultAmount": 1100,
+        "oneTimeLabel": "One-Time Offering",
+        "monthlyLabel": "Monthly Sankalp",
+        "causeLabel": "Select Seva / Cause",
+        "amountLabel": "Offering Amount (INR)",
+        "customAmountLabel": "Or enter custom amount (₹)",
+        "donorSectionTitle": "Devotee & 80G Receipt Details",
+        "nameLabel": "Full Name",
+        "emailLabel": "Email Address (for receipt)",
+        "phoneLabel": "Mobile / WhatsApp Number",
+        "cityLabel": "City",
+        "gotraLabel": "Gotra / Family Name (Optional for Sankalp)",
+        "sankalpLabel": "Special Tithi or Prayer Note (Optional)",
+        "g80ToggleLabel": "I need a Section 80G Tax Exemption Certificate",
+        "g80Hint": "PAN is required by the Income Tax Dept. for Form 10BE & 80G receipts.",
+        "panLabel": "PAN Number (10 characters)",
+        "panPlaceholder": "ABCDE1234F",
+        "paymentTitle": "Choose Payment Mode (Demo)",
+        "paymentMethods": [
+          { "id": "upi", "label": "UPI / QR (GPay, PhonePe, BHIM)", "hint": "Instant zero-fee transfer" },
+          { "id": "card", "label": "Debit / Credit Card", "hint": "Visa, Mastercard, RuPay" },
+          { "id": "netbanking", "label": "NetBanking", "hint": "All major Indian banks" }
+        ],
+        "submitLabel": "Complete Seva Offering",
+        "processingLabel": "Confirming Offering...",
+        "trustNote": "Demo mode: No real money is charged. An instant printable mock 80G receipt is generated.",
+        "receipt": {
+          "title": "80G Donation & Seva Receipt",
+          "subtitle": "Shri Padmanabha Seva Mandir Charitable Trust acknowledges your sacred offering with gratitude.",
+          "refLabel": "Receipt Reference",
+          "dateLabel": "Date",
+          "donorLabel": "Devotee Name",
+          "panLabel": "Donor PAN",
+          "causeLabel": "Seva / Cause",
+          "amountLabel": "Amount Received",
+          "frequencyLabel": "Frequency",
+          "trustRegLabel": "Trust 80G URN",
+          "trustRegValue": "AAATS4821P/80G/2025-30",
+          "printLabel": "Print / Save Receipt",
+          "newDonationLabel": "Make Another Offering"
+        }
+      }
+    },
+    "events": {
+      "seo": {
+        "title": "Festivals & Events Calendar",
+        "description": "Browse upcoming temple utsavs, Ekadashi satsangs, and cultural gatherings. View the monthly calendar and RSVP online."
+      },
+      "header": {
+        "title": "Festivals, Satsangs & Calendar",
+        "subtitle": "Switch between the upcoming list and monthly calendar, and reserve your community pass."
+      },
+      "sections": ["eventsExplorer", "rangoli", "timings", "cta"],
+      "rsvp": {
+        "title": "Reserve Event Pass / RSVP",
+        "subtitle": "Receive an instant confirmation pass for smooth temple entry.",
+        "nameLabel": "Full Name",
+        "phoneLabel": "Mobile Number",
+        "emailLabel": "Email (Optional)",
+        "passesLabel": "Number of Passes",
+        "prasadLabel": "Prasad / Seva Preference",
+        "prasadOptions": [
+          { "value": "none", "label": "Darshan Pass Only" },
+          { "value": "sattvic-prasad", "label": "Include Sattvic Maha-Prasad" },
+          { "value": "special-seva", "label": "Include Sankalp Archana" }
+        ],
+        "submitLabel": "Confirm RSVP Pass",
+        "successTitle": "Pass Confirmed!",
+        "successNote": "Please show this pass code at the Sabhamandap Seva Desk.",
+        "ticketLabel": "Pass Reference",
+        "anotherLabel": "Book Another Pass"
+      }
+    },
+    "timings": {
+      "seo": {
+        "title": "Darshan & Aarti Timings",
+        "description": "Daily Kakad Aarti, Sarva Darshan, Madhyanha Naivedya, Sandhya Maha-Aarti, Ekadashi timings, and visitor guidelines."
+      },
+      "header": {
+        "title": "Darshan, Aarti & Special Tithi Timings",
+        "subtitle": "Plan a serene visit to the sanctum with daily schedules and festival exceptions."
+      },
+      "sections": ["timingsSchedule", "rangoli", "live", "cta"],
+      "dailyTitle": "Daily Nitya Vidhi Schedule",
+      "specialTitle": "Ekadashi, Pournima & Special Tithis",
+      "guidelinesTitle": "Sanctum & Visitor Guidelines"
     },
     "gallery": {
       "seo": {
-        "title": "Gallery",
-        "description": "Photos of our recent work and our workplace."
+        "title": "Temple Photo Gallery",
+        "description": "Photographs of temple architecture, Kartik Deepotsav, Sandhya Aarti, Kamadhenu Gaushala, and Ved Pathshala."
       },
       "header": {
-        "title": "Gallery",
-        "subtitle": "A look at our recent work."
+        "title": "Sacred Spaces & Festival Moments",
+        "subtitle": "Filter photographs across temple architecture, festivals, daily seva, and our Pathshala."
+      },
+      "sections": ["galleryFull", "volunteerCta"],
+      "allLabel": "All Photos"
+    },
+    "live": {
+      "seo": {
+        "title": "Live Darshan & Aarti",
+        "description": "Watch live Garbhagriha Darshan and daily Sandhya Maha-Aarti on YouTube from anywhere in the world."
+      },
+      "header": {
+        "title": "Live Darshan & Sandhya Aarti",
+        "subtitle": "Join the sanctum prayers live during Kakad Aarti (05:30 AM) and Sandhya Aarti (07:00 PM IST)."
+      },
+      "sections": ["liveStream", "rangoli", "timings", "cta"],
+      "scheduleTitle": "Daily Livestream Broadcast Times",
+      "highlightsTitle": "Recent Festival Recordings"
+    },
+    "volunteer": {
+      "seo": {
+        "title": "Volunteer Seva",
+        "description": "Register as a temple volunteer for Annadaan kitchen, festival crowd care, Gaushala support, or cultural education."
+      },
+      "header": {
+        "title": "Join Temple Volunteer Seva",
+        "subtitle": "Contribute your time and skills to Annakshetra, festival coordination, or Pathshala mentoring."
+      },
+      "sections": ["volunteerForm", "stats", "testimonials"],
+      "form": {
+        "title": "Volunteer Registration",
+        "subtitle": "Choose a seva area and availability. Our coordinator will contact you for orientation.",
+        "sevaAreas": [
+          "Annakshetra (Prasad Serving & Kitchen)",
+          "Festival Crowd & Senior Citizen Care",
+          "Kamadhenu Gaushala Support",
+          "Ved Pathshala & Youth Cultural Circle",
+          "Digital Live-Stream & Archive Seva"
+        ],
+        "availabilities": [
+          "Weekends (Saturday / Sunday)",
+          "Weekday Mornings",
+          "Major Festivals & Ekadashi Only",
+          "Flexible / On-Call"
+        ],
+        "nameLabel": "Full Name",
+        "phoneLabel": "Mobile / WhatsApp Number",
+        "emailLabel": "Email Address",
+        "cityLabel": "Neighbourhood / City",
+        "sevaAreaLabel": "Preferred Seva Area",
+        "availabilityLabel": "Availability",
+        "skillsLabel": "Languages / Relevant Experience (Optional)",
+        "skillsPlaceholder": "Marathi, Hindi, English, first-aid, cooking, photography...",
+        "consentLabel": "I agree to follow temple volunteer conduct and privacy guidelines.",
+        "submitLabel": "Submit Volunteer Application",
+        "submittingLabel": "Submitting...",
+        "successTitle": "Dhanyavaad! Volunteer Application Received",
+        "successMessage": "Our Seva Coordinator will reach out within 48 hours with upcoming orientation dates.",
+        "refLabel": "Volunteer Reference"
       }
+    },
+    "reports": {
+      "seo": {
+        "title": "Reports & Downloads",
+        "description": "Download annual impact reports, Section 80G & 12A certificates, audited financial statements, and the 2027 Temple Panchang."
+      },
+      "header": {
+        "title": "Annual Reports, 80G Certificates & Panchang",
+        "subtitle": "Complete financial transparency and downloadable resources for devotees and patrons."
+      },
+      "sections": ["reportsList", "trustBadges", "cta"],
+      "allLabel": "All Documents",
+      "downloadLabel": "Download PDF",
+      "previewLabel": "Key Highlights",
+      "downloadedNote": "Document summary downloaded (demo)"
     },
     "faq": {
       "seo": {
-        "title": "Frequently asked questions",
-        "description": "Answers to common questions about our services, pricing and bookings."
+        "title": "Frequently Asked Questions",
+        "description": "Answers about darshan timings, Section 80G tax receipts, event RSVPs, and volunteering."
       },
       "header": {
-        "title": "Frequently asked questions",
-        "subtitle": "Cannot find your answer? Call or WhatsApp us."
-      }
+        "title": "Frequently Asked Questions",
+        "subtitle": "Helpful answers for visiting devotees, donors, and volunteers."
+      },
+      "sections": ["faq", "cta"]
     },
     "contact": {
       "seo": {
-        "title": "Contact us",
-        "description": "Call, WhatsApp, email or visit Sample Business in Pune."
+        "title": "Contact Temple Office",
+        "description": "Reach Shri Padmanabha Seva Mandir office in Sadashiv Peth, Pune for seva bookings, 80G queries, and visitor assistance."
       },
       "header": {
-        "title": "Contact us",
-        "subtitle": "We usually reply within an hour on working days."
+        "title": "Contact the Temple Office",
+        "subtitle": "Reach our Seva Desk for group darshan, Annadaan sponsorship, or 80G receipt support."
       },
+      "sections": ["contactMain", "map", "faq"],
       "form": {
-        "title": "Send us a message",
-        "subtitle": "Share a few details and we will get back to you."
+        "eyebrow": "Write to Us",
+        "title": "Send a Message to the Seva Desk",
+        "subtitle": "We respond to all enquiries within one working day."
       },
       "info": {
-        "title": "Reach us directly"
+        "eyebrow": "Visit or Call",
+        "title": "Mandir Address & Helpline"
       },
       "map": {
-        "title": "Find us"
+        "eyebrow": "Location",
+        "title": "Find Us in Sadashiv Peth, Pune",
+        "subtitle": "10 minutes from Pune Metro Mandai Station."
       }
     }
   },
@@ -258,93 +553,115 @@
     "closeMenu": "Close menu",
     "close": "Close",
     "breadcrumb": "Breadcrumb",
-    "menuTitle": "Menu",
-    "toggleTheme": "Toggle dark mode",
-    "callNow": "Call now",
+    "menuTitle": "Navigation",
+    "toggleTheme": "Toggle colour theme",
+    "callNow": "Call Seva Desk",
     "whatsapp": "WhatsApp",
-    "whatsappAria": "Chat with us on WhatsApp",
-    "email": "Email us",
-    "getDirections": "Get directions",
-    "learnMore": "Learn more",
-    "viewAll": "View all",
-    "backToServices": "All services",
+    "whatsappAria": "Chat on WhatsApp",
+    "email": "Email",
+    "getDirections": "Get Directions",
+    "learnMore": "Learn More",
+    "viewAll": "View All",
+    "backToCauses": "All Causes & Sevas",
+    "backToEvents": "All Events",
     "sampleBadge": "Sample",
-    "externalLinkSuffix": "(opens in a new tab)",
+    "externalLinkSuffix": "(opens in new tab)",
     "contactInfo": {
-      "phone": "Phone",
+      "phone": "Seva Helpline",
       "email": "Email",
-      "address": "Address",
-      "hours": "Opening hours",
+      "address": "Mandir Address",
+      "hours": "Darshan Hours",
       "closed": "Closed"
     },
     "days": {
-      "Mo": "Monday",
-      "Tu": "Tuesday",
-      "We": "Wednesday",
-      "Th": "Thursday",
-      "Fr": "Friday",
-      "Sa": "Saturday",
-      "Su": "Sunday"
+      "Mo": "Mon",
+      "Tu": "Tue",
+      "We": "Wed",
+      "Th": "Thu",
+      "Fr": "Fri",
+      "Sa": "Sat",
+      "Su": "Sun"
     },
     "map": {
-      "load": "Show map",
-      "note": "The map is loaded from Google Maps only when you click.",
-      "iframeTitle": "Map showing our location"
+      "load": "Load Interactive Map",
+      "note": "Loads OpenStreetMap embed on click to keep the page fast.",
+      "iframeTitle": "Map showing Shri Padmanabha Seva Mandir, Pune"
     },
     "video": {
-      "play": "Play video"
+      "play": "Play Live Darshan Stream"
     },
     "cookie": {
-      "message": "We use only essential cookies and local storage to run this site. Embedded maps and videos load only when you click them.",
-      "accept": "OK",
-      "decline": "Dismiss",
-      "policyLink": "Privacy policy"
+      "message": "We use minimal local storage to remember your theme preference. No tracking cookies are used.",
+      "accept": "Accept",
+      "decline": "Decline",
+      "policyLink": "Privacy Policy"
+    },
+    "causes": {
+      "raisedOf": "raised of",
+      "supportersLabel": "devotees",
+      "donateCta": "Sponsor Seva",
+      "sevaDakshinaLabel": "Suggested Seva Dakshina",
+      "allCategories": "All Causes"
+    },
+    "events": {
+      "rsvpCta": "View & RSVP",
+      "freeEntry": "Free Community RSVP",
+      "sevaPassLabel": "Seva Pass",
+      "spotsLeft": "passes left",
+      "listView": "List View",
+      "calendarView": "Calendar View",
+      "noEventsDay": "No scheduled utsavs on this date.",
+      "allCategories": "All Events",
+      "scheduleTitle": "Programme Schedule",
+      "venueLabel": "Venue",
+      "dateLabel": "Date",
+      "timeLabel": "Time"
     },
     "form": {
       "labels": {
-        "name": "Your name",
-        "phone": "Phone number",
+        "name": "Your Name",
+        "phone": "Phone / WhatsApp",
         "email": "Email",
-        "service": "Service",
-        "message": "How can we help?",
-        "consent": "I agree to be contacted about my enquiry and accept the privacy policy."
+        "service": "Enquiry Topic",
+        "message": "Message",
+        "consent": "I agree to the privacy policy for handling my enquiry."
       },
       "placeholders": {
-        "name": "Full name",
-        "phone": "+91 98765 43210",
-        "email": "you@example.com",
-        "message": "Tell us a little about what you need"
+        "name": "e.g. Rajesh Deshmukh",
+        "phone": "+91 98220 12345",
+        "email": "name@example.com",
+        "message": "Share your seva date, group size, or question..."
       },
       "optional": "optional",
-      "selectService": "Not sure yet",
-      "submit": "Send message",
-      "submitting": "Sending…",
-      "successTitle": "Thank you!",
-      "successMessage": "Your message has been received. We will get back to you shortly.",
-      "errorMessage": "Something went wrong. Please try again, or call or WhatsApp us.",
+      "selectService": "Select topic",
+      "submit": "Send Message",
+      "submitting": "Sending...",
+      "successTitle": "Message Received",
+      "successMessage": "Thank you for contacting Shri Padmanabha Seva Mandir. Our Seva Desk will respond shortly.",
+      "errorMessage": "Something went wrong. Please try again or call our Seva Helpline.",
       "errors": {
-        "required": "This field is required.",
-        "invalidEmail": "Please enter a valid email address.",
-        "invalidPhone": "Please enter a valid phone number.",
-        "tooShort": "This is too short.",
-        "tooLong": "This is too long.",
-        "consent": "Please accept to continue."
+        "required": "This field is required",
+        "invalidEmail": "Please enter a valid email address",
+        "invalidPhone": "Please enter a valid phone number",
+        "tooShort": "Please enter a little more detail",
+        "tooLong": "Text is too long",
+        "consent": "Please accept the privacy policy"
       }
     },
     "footer": {
-      "contact": "Contact",
-      "legal": "Legal",
-      "followUs": "Follow us",
-      "gstin": "GSTIN"
+      "contact": "Temple Office",
+      "legal": "Trust & Legal",
+      "followUs": "Connect",
+      "gstin": "Trust Reg"
     },
     "legal": {
       "lastUpdated": "Last updated"
     },
     "notFound": {
       "code": "404",
-      "title": "Page not found",
-      "message": "The page you are looking for does not exist or has moved.",
-      "cta": "Back to home"
+      "title": "Page Not Found",
+      "message": "The page you are looking for may have moved. Return to the temple home page or explore our daily timings.",
+      "cta": "Return Home"
     }
   }
 }
