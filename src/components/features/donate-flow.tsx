@@ -2,7 +2,7 @@
 
 import { CheckCircle2, Printer, ShieldCheck } from "lucide-react";
 import { useSearchParams } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 
 import { Button } from "@/components/ui/button";
 import { Checkbox } from "@/components/ui/checkbox";
@@ -60,12 +60,6 @@ export function DonateFlow({ config, causes, trustName, endpoint }: DonateFlowPr
   const [error, setError] = useState<string | null>(null);
   const [submitting, setSubmitting] = useState(false);
   const [receipt, setReceipt] = useState<ReceiptState | null>(null);
-
-  useEffect(() => {
-    if (initialCauseParam && causes.some((c) => c.slug === initialCauseParam)) {
-      setCauseSlug(initialCauseParam);
-    }
-  }, [initialCauseParam, causes]);
 
   const activeCause = causes.find((c) => c.slug === causeSlug) ?? causes[0];
   const presets = activeCause?.suggestedAmounts ?? config.presetAmounts;

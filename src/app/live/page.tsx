@@ -51,6 +51,7 @@ export default async function LivePage() {
                       videoId={live.youtubeId}
                       title={live.streamTitle}
                       playLabel={site.ui.video.play}
+                      poster={live.poster.src}
                     />
                     <div className="flex flex-wrap items-center justify-between gap-2">
                       <h2 className="font-heading text-2xl font-bold">{live.streamTitle}</h2>
@@ -89,6 +90,7 @@ export default async function LivePage() {
                           videoId={h.youtubeId}
                           title={h.title}
                           playLabel={site.ui.video.play}
+                          poster={live.poster.src}
                         />
                         <div>
                           <p className="text-xs font-semibold text-highlight">

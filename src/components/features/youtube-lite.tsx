@@ -7,13 +7,15 @@ type YouTubeLiteProps = {
   videoId: string;
   title: string;
   playLabel: string;
+  /** Local WebP poster; falls back to the YouTube thumbnail. */
+  poster?: string;
 };
 
 /**
  * Lite YouTube embed: shows the thumbnail first and loads the real player
  * (youtube-nocookie.com, ~1 MB) only after a click.
  */
-export function YouTubeLite({ videoId, title, playLabel }: YouTubeLiteProps) {
+export function YouTubeLite({ videoId, title, playLabel, poster }: YouTubeLiteProps) {
   const [playing, setPlaying] = useState(false);
 
   return (
@@ -35,7 +37,7 @@ export function YouTubeLite({ videoId, title, playLabel }: YouTubeLiteProps) {
           aria-label={`${playLabel}: ${title}`}
         >
           <NextImage
-            src={`https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`}
+            src={poster ?? `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`}
             alt=""
             fill
             unoptimized

@@ -14,3 +14,5 @@ All images in `public/images/` are locally hosted WebP files sourced from Wikime
 | `public/images/event-aarti.webp` | https://commons.wikimedia.org/wiki/File:Aarti,_Ganga_Aarti_at_Dashashwamedh_Ghat,_Varanasi.jpg | Chetanbtc | CC BY-SA 4.0 |
 | `public/images/event-utsv.webp` | https://commons.wikimedia.org/wiki/File:An_oil_lamp_17_10_2010.JPG | Joydeep | CC BY-SA 3.0 |
 | `public/images/gallery-heritage.webp` | https://commons.wikimedia.org/wiki/File:Badami_caves_,_Indian_rock-cut_architecture,_Chalukya_architecture,_the_6th_century.jpg | Wikimedia Commons contributor | CC BY-SA 4.0 |
+
+Note: `hero-temple.webp` is cropped to 1000×625 and recompressed from the source (modification under the same licence). Images come from Wikimedia Commons rather than Pexels/Unsplash.

@@ -6,6 +6,7 @@ import { Poppins, Rozha_One } from "next/font/google";
  */
 const body = Poppins({
   subsets: ["latin", "devanagari"],
+  preload: false,
   display: "swap",
   weight: ["400", "500", "600", "700"],
   variable: "--wt-font-body",
@@ -13,6 +14,7 @@ const body = Poppins({
 
 const heading = Rozha_One({
   subsets: ["latin", "devanagari"],
+  preload: false,
   display: "swap",
   weight: ["400"],
   variable: "--wt-font-heading",

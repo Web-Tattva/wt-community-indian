@@ -1,7 +1,7 @@
 import { Check } from "lucide-react";
 
 import { AartiTimingsCard } from "@/components/features/aarti-timings-card";
-import { MandalaHeroSvg } from "@/components/motion/effects/rangoli-draw";
+import { MandalaHeroSvg } from "@/components/motion/effects/rangoli-svg";
 import { HeavyEffect } from "@/components/motion/heavy-effect";
 import { Button, Container, Image, SmartLink } from "@/components/primitives";
 import type { Site, TimingsData } from "@/lib/schema";
@@ -24,7 +24,7 @@ export function HeroSection({ hero, timings, externalLabel }: HeroSectionProps) 
       {/* Subtle Mandala line-draw ornament */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-24 -right-24 size-96 opacity-20 sm:size-[28rem] lg:right-8 lg:top-4 lg:opacity-25"
+        className="pointer-events-none absolute -top-24 -right-24 hidden size-96 opacity-20 sm:block sm:size-[28rem] lg:right-8 lg:top-4 lg:opacity-25"
       >
         <HeavyEffect
           effect="mandalaHero"
@@ -33,7 +33,7 @@ export function HeroSection({ hero, timings, externalLabel }: HeroSectionProps) 
         />
       </div>
 
-      <Container className="relative z-10 grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
+      <Container className="relative z-10 grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
         <div className="space-y-6 lg:col-span-7">
           {hero.eyebrow ? (
             <p className="inline-flex items-center gap-2 rounded-full border border-highlight/30 bg-accent/60 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-accent-foreground">
@@ -78,10 +78,11 @@ export function HeroSection({ hero, timings, externalLabel }: HeroSectionProps) 
 
         <div className="space-y-5 lg:col-span-5">
           {hero.image ? (
-            <div className="relative aspect-16/10 overflow-hidden rounded-2xl border shadow-md">
+            <div className="relative hidden aspect-16/10 overflow-hidden rounded-2xl border shadow-md sm:block">
               <Image
                 image={hero.image}
-                preload
+                loading="eager"
+                fetchPriority="high"
                 sizes="(max-width: 1024px) 100vw, 42vw"
                 className="h-full w-full object-cover"
               />

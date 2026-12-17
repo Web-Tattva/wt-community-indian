@@ -27,7 +27,7 @@ Next.js 16 (App Router, static export) · React 19 · TypeScript strict · Tailw
 2. **All data access goes through `src/lib/data.ts` (server-only).** Never import JSON files in pages or components.
 3. **Strict zod schemas** in `src/lib/schema.ts`; form schemas live in `src/lib/form-schemas.ts` and are loaded lazily by `src/lib/lazy-resolver.ts`.
 4. **Static-export safe.** Every dynamic route (`/causes/[slug]`, `/events/[slug]`, `/legal/[slug]`) has `generateStaticParams` and `dynamicParams = false`.
-5. **Performance & Accessibility.** Heavy motion (`mandalaHero`, `rangoli`) is gated by `<HeavyEffect>` and turns off when `features.lite` or `prefers-reduced-motion` is on. YouTube embeds and maps load on click (`YouTubeLite`, `MapEmbed`).
+5. **Performance & Accessibility.** Heavy motion (`mandalaHero`, `rangoli`) is gated by `<HeavyEffect>` and turns off when `features.lite` or `prefers-reduced-motion` is on. YouTube embeds and maps load on click (`YouTubeLite`, with the local `data/live.json` poster; `MapEmbed`). Keep static SVG posters in `motion/effects/rangoli-svg.tsx` (no GSAP import) so GSAP stays out of the first load; fonts use `preload: false` so the Devanagari subsets load on demand; the hero photo is hidden below 640px so the h1 is the mobile LCP.
 
 ## Switching the colour preset and font pairing
 

@@ -7,14 +7,17 @@ import { Eczar, Hind } from "next/font/google";
 const body = Hind({
   subsets: ["latin", "devanagari"],
   display: "swap",
-  weight: ["400", "500", "600", "700"],
+  weight: ["400", "600", "700"],
+  // Devanagari faces load on demand (unicode-range); preloading all subsets and weights hurt mobile LCP.
+  preload: false,
   variable: "--wt-font-body",
 });
 
 const heading = Eczar({
   subsets: ["latin", "devanagari"],
   display: "swap",
-  weight: ["600", "700", "800"],
+  weight: ["700"],
+  preload: false,
   variable: "--wt-font-heading",
 });
 

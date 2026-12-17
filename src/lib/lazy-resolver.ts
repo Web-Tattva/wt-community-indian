@@ -8,7 +8,7 @@ import type { z } from "zod";
 export function lazyZodResolver<T extends FieldValues>(
   loadSchema: () => Promise<z.ZodType<T>>,
 ): Resolver<T> {
-  return async (values) => {
+  return (async (values: T) => {
     const schema = await loadSchema();
     const result = schema.safeParse(values);
     if (result.success) {
@@ -25,5 +25,5 @@ export function lazyZodResolver<T extends FieldValues>(
       }
     }
     return { values: {} as T, errors };
-  };
+  }) as unknown as Resolver<T>;
 }

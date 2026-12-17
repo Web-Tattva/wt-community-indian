@@ -28,6 +28,7 @@ export function LiveSection({ id, tone, copy, live, playLabel }: LiveSectionProp
             videoId={live.youtubeId}
             title={live.streamTitle}
             playLabel={playLabel}
+            poster={live.poster.src}
           />
         </div>
 

@@ -102,7 +102,7 @@ export function ContactForm({ copy, privacy, topics, endpoint }: ContactFormProp
           name="subject"
           label={copy.labels.service}
           optionalLabel={copy.optional}
-          placeholder={copy.selectService}
+          emptyLabel={copy.selectService}
           options={topics}
           errorMessages={errors}
         />

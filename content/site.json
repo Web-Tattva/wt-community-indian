@@ -242,8 +242,8 @@
         "image": {
           "src": "/images/hero-temple.webp",
           "alt": "Sacred brass bell inside Shri Padmanabha Seva Mandir sanctum",
-          "width": 1200,
-          "height": 1951
+          "width": 1000,
+          "height": 625
         },
         "aartiCardTitle": "Today's Aarti & Darshan",
         "aartiCardLink": { "label": "Full Schedule & Guidelines", "href": "/timings" }

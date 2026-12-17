@@ -42,10 +42,16 @@ export function FestivalCountdown({
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
-    setMounted(true);
-    setTime(calcTimeLeft(targetDate));
-    const timer = setInterval(() => setTime(calcTimeLeft(targetDate)), 1000);
-    return () => clearInterval(timer);
+    const tick = () => {
+      setMounted(true);
+      setTime(calcTimeLeft(targetDate));
+    };
+    const first = setTimeout(tick, 0);
+    const timer = setInterval(tick, 1000);
+    return () => {
+      clearTimeout(first);
+      clearInterval(timer);
+    };
   }, [targetDate]);
 
   const boxes = [

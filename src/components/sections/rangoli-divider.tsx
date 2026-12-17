@@ -1,6 +1,6 @@
 import { Container } from "@/components/primitives";
 import { HeavyEffect } from "@/components/motion/heavy-effect";
-import { RangoliSvg } from "@/components/motion/effects/rangoli-draw";
+import { RangoliSvg } from "@/components/motion/effects/rangoli-svg";
 import type { SectionBaseProps } from "./types";
 
 export function RangoliDivider({ tone = "default", id }: SectionBaseProps) {

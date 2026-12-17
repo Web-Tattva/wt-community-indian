@@ -1,4 +1,4 @@
-import type { Day, Faq, Service, Site } from "@/lib/schema";
+import type { Day, Faq, Site } from "@/lib/schema";
 import { absoluteUrl } from "@/lib/site-utils";
 
 import { CATEGORY_SCHEMA_TYPES } from "./categories";
@@ -90,18 +90,6 @@ export function breadcrumbJsonLd(site: Site, items: { name: string; path: string
       name: item.name,
       item: absoluteUrl(site, item.path),
     })),
-  };
-}
-
-export function serviceJsonLd(site: Site, service: Service): JsonLdObject {
-  return {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    name: service.title,
-    description: service.summary,
-    url: absoluteUrl(site, `/services/${service.slug}`),
-    provider: { "@id": businessId(site) },
-    areaServed: { "@type": "City", name: site.contact.address.city },
   };
 }
 
